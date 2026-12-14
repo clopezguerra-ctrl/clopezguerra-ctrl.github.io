@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teaching · Claudio López-Guerra</title>
+<meta name="description" content="Claudio López-Guerra is a political philosopher at the University of Richmond working on democratic theory, political ethics, and institutional design.">
+<meta name="author" content="Claudio López-Guerra">
+<meta property="og:title" content="Teaching · Claudio López-Guerra">
+<meta property="og:description" content="Claudio López-Guerra is a political philosopher at the University of Richmond working on democratic theory, political ethics, and institutional design.">
+<meta property="og:image" content="assets/img/portrait.jpg">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="index.html">Claudio López-Guerra</a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="equal-subjection.html">Equal Subjection</a></li>
+      <li><a href="teaching.html" aria-current="page">Teaching</a></li>
+      <li><a href="writing.html">Public Writing</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    </nav>
+  </div>
+</header>
+<div class="band">
+  <img src="assets/img/photo-cactus.jpg" alt="" style="object-position:50% 30%">
+  <span class="credit">Photograph © Claudio López-Guerra</span>
+  <div class="title"><h1>Teaching</h1></div>
+</div>
+<main id="main">
+<section class="section">
+  <div class="wrap"><div class="prose">
+    <p class="lede">I teach undergraduate courses at the University of Richmond for the Political Science and PPEL
+    (Philosophy, Politics, Economics, and Law) programs.</p>
+    <p>Learning <em>about</em> political philosophy is not the same as learning <em>to do</em> political philosophy.
+    My primary goal as a teacher is to help my students do both. I encourage them to think of me as a personal
+    trainer—of their minds. My job is to challenge and motivate them to become more rigorous, critical thinkers.
+    Getting fit, both physically and intellectually, requires stepping out of our comfort zones. To that end, I
+    treat the classroom as a laboratory of ideas: we run experiments, we make mistakes, and we learn from the
+    process. This often involves tackling the most divisive political issues of our time, which I believe can be
+    discussed in an open, honest, and civil way, giving every viewpoint a fair, respectful hearing.</p>
+    <p>Here are descriptions of some of the courses I teach. The syllabi are available upon
+    <a href="mailto:clopezgu@richmond.edu?subject=Syllabus%20request">request</a>.</p>
+  </div></div>
+</section>
+<section class="section">
+  <div class="wrap"><div class="prose">
+    <article class="course">
+      <span class="code">PPEL 262</span>
+      <h3>Law and Social Order: Property Rights</h3>
+      <p>PPEL 262 is one of the core courses of the PPEL program at the University of Richmond. Its purpose is to
+      apply the program’s distinctive interdisciplinary framework to the analysis of a particular area of law. This
+      specific version of the course focuses on property rights. Property is a legal institution. Is it also a
+      natural right? If so, what are the moral foundations of this right? What are its limits? How is the right to
+      property related to other rights? What is the relationship between property rights and social justice? Is
+      taxation theft? Do we have full ownership rights over our bodies? Can patents be justified on the basis of a
+      right to intellectual property? Is the right to bequeath or inherit property more limited than the right to
+      use property in other ways? These are some of the questions explored in this course.</p>
+    </article>
+    <article class="course">
+      <span class="code">PLSC 400 · Senior Seminar</span>
+      <h3>Reimagining Political Institutions</h3>
+      <p>Political institutions can and sometimes should be revised, reimagined, and redesigned. At the time of
+      their creation or adoption, a certain institutional framework might have been the right option given the
+      circumstances. But circumstances change, and so does our capacity to imagine and conceive better
+      alternatives. The predominant political institutions in our world, both at the national and international
+      levels, seem to be malfunctioning. What should we do about this? How can our institutions be improved to
+      solve old and new political problems? The goal of this course is to provide an opportunity for students to
+      think creatively and carefully about these questions. Combining the insights of empirical political science
+      and normative political theory, scholars have recently proposed interesting institutional innovations. The
+      purpose of this class is to examine them critically.</p>
+    </article>
+  </div></div>
+</section>
+</main>
+<div class="contact-sheet" aria-hidden="true">
+  <img src="assets/img/photo-fence.jpg" alt="" loading="lazy">
+  <img src="assets/img/photo-bricks.jpg" alt="" loading="lazy">
+  <img src="assets/img/photo-glass.jpg" alt="" loading="lazy">
+  <img src="assets/img/photo-cactus.jpg" alt="" loading="lazy">
+</div>
+<footer class="site-footer">
+  <div class="inner">
+    <p class="foot-copy">© 2026 Claudio López-Guerra · University of Richmond</p>
+    <p class="foot-mail"><a href="mailto:clopezgu@richmond.edu">clopezgu@richmond.edu</a></p>
+  </div>
+</footer>
+<dialog class="lightbox" id="lightbox" aria-label="Enlarged image">
+  <button class="close" type="button">Close ✕</button>
+  <img src="" alt="">
+</dialog>
+<script>
+  // mobile menu
+  const t = document.querySelector('.menu-toggle'), n = document.getElementById('nav');
+  t.addEventListener('click', () => { const o = n.classList.toggle('open'); t.setAttribute('aria-expanded', o); });
+  // lightbox for book images
+  const lb = document.getElementById('lightbox'), li = lb.querySelector('img');
+  document.querySelectorAll('[data-full]').forEach(b => b.addEventListener('click', () => {
+    li.src = b.dataset.full; li.alt = b.querySelector('img').alt; lb.showModal();
+  }));
+  lb.addEventListener('click', () => lb.close());
+  // copy the discount code
+  document.querySelectorAll('.copy').forEach(btn => btn.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(btn.dataset.code); btn.textContent = 'Copied'; }
+    catch (e) { btn.textContent = 'Select the code to copy'; }
+    setTimeout(() => btn.textContent = 'Copy code', 2200);
+  }));
+</script>
+</body>
+</html>

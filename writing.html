@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Public Writing · Claudio López-Guerra</title>
+<meta name="description" content="Claudio López-Guerra is a political philosopher at the University of Richmond working on democratic theory, political ethics, and institutional design.">
+<meta name="author" content="Claudio López-Guerra">
+<meta property="og:title" content="Public Writing · Claudio López-Guerra">
+<meta property="og:description" content="Claudio López-Guerra is a political philosopher at the University of Richmond working on democratic theory, political ethics, and institutional design.">
+<meta property="og:image" content="assets/img/portrait.jpg">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="index.html">Claudio López-Guerra</a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="equal-subjection.html">Equal Subjection</a></li>
+      <li><a href="teaching.html">Teaching</a></li>
+      <li><a href="writing.html" aria-current="page">Public Writing</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    </nav>
+  </div>
+</header>
+<div class="band">
+  <img src="assets/img/photo-bricks.jpg" alt="" style="object-position:50% 40%">
+  <span class="credit">Photograph © Claudio López-Guerra</span>
+  <div class="title"><h1>Public Writing</h1></div>
+</div>
+<main id="main">
+<section class="section">
+  <div class="wrap"><div class="prose">
+    <p class="lede">I occasionally write op-eds and essays for newspapers and magazines. My work has appeared in
+    venues such as <em>La Diaria</em>, <em>Nexos</em>, <em>Reforma</em>, <em>The Guardian</em>, and
+    <em>The Hill</em>. My work has also been mentioned in the
+    <a href="https://www.nytimes.com/2016/04/25/opinion/should-everybody-vote.html"><em>New York Times</em></a>
+    and in the
+    <a href="https://insurancenewsnet.com/oarticle/williams-democracy-is-under-assault-and-not-just-in-ukraine-we-need-to-stand-our-ground-here"><em>Richmond Times-Dispatch</em></a>.</p>
+  </div></div>
+</section>
+</main>
+<div class="contact-sheet" aria-hidden="true">
+  <img src="assets/img/photo-fence.jpg" alt="" loading="lazy">
+  <img src="assets/img/photo-bricks.jpg" alt="" loading="lazy">
+  <img src="assets/img/photo-glass.jpg" alt="" loading="lazy">
+  <img src="assets/img/photo-cactus.jpg" alt="" loading="lazy">
+</div>
+<footer class="site-footer">
+  <div class="inner">
+    <p class="foot-copy">© 2026 Claudio López-Guerra · University of Richmond</p>
+    <p class="foot-mail"><a href="mailto:clopezgu@richmond.edu">clopezgu@richmond.edu</a></p>
+  </div>
+</footer>
+<dialog class="lightbox" id="lightbox" aria-label="Enlarged image">
+  <button class="close" type="button">Close ✕</button>
+  <img src="" alt="">
+</dialog>
+<script>
+  // mobile menu
+  const t = document.querySelector('.menu-toggle'), n = document.getElementById('nav');
+  t.addEventListener('click', () => { const o = n.classList.toggle('open'); t.setAttribute('aria-expanded', o); });
+  // lightbox for book images
+  const lb = document.getElementById('lightbox'), li = lb.querySelector('img');
+  document.querySelectorAll('[data-full]').forEach(b => b.addEventListener('click', () => {
+    li.src = b.dataset.full; li.alt = b.querySelector('img').alt; lb.showModal();
+  }));
+  lb.addEventListener('click', () => lb.close());
+  // copy the discount code
+  document.querySelectorAll('.copy').forEach(btn => btn.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(btn.dataset.code); btn.textContent = 'Copied'; }
+    catch (e) { btn.textContent = 'Select the code to copy'; }
+    setTimeout(() => btn.textContent = 'Copy code', 2200);
+  }));
+</script>
+</body>
+</html>
