@@ -345,8 +345,8 @@ EQUAL = band("photo-glass.jpg", "<em>Equal Subjection</em>", color=True, positio
       justice, which political philosophers, focused on the problem of decision-<em>making</em> justice, have
       overlooked.</p>
       <p>The thesis of the book is that justice requires high public officials to have much more skin in the game.
-      Specifically, it requires the realization of a novel kind of political equality—equal subjection. Equal
-      subjection requires those who rule to become full and equal participants in the political community as users
+      Specifically, it demands the realization of a novel kind of political equality—equal subjection. Under equal
+      subjection, those who have ruled would become full and equal participants in the political community as users
       of the goods and services that constitute the reason for the existence of governments. Mere “equality under
       the law” falls short of the requirements of justice.</p>
       <p>The book contributes to the search for innovations to improve the performance of governments. It expands
