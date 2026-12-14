@@ -299,3 +299,9 @@ main { flex: 1 0 auto; }
 .portrait-fig figcaption { margin-top: 1.9rem; font-family: var(--sans); font-size: .78rem; color: var(--ink-3); }
 .portrait-fig figcaption a { color: inherit; }
 .portrait-fig figcaption a:hover { color: var(--accent); }
+.portrait-fig figcaption { text-align: center; }
+@media (max-width: 860px) {
+  .portrait-fig { max-width: 22rem; }
+  .portrait-fig .portrait { max-width: none; }
+  .portrait-fig figcaption { margin-right: 1.2rem; }  /* same width as the photo */
+}
