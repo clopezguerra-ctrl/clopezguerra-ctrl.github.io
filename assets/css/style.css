@@ -293,3 +293,9 @@ address { font-style: normal; font-size: 1.2rem; line-height: 1.7; }
 /* keep the footer at the bottom of the window on short pages */
 body { min-height: 100vh; display: flex; flex-direction: column; }
 main { flex: 1 0 auto; }
+
+/* photo credit under the home page portrait */
+.portrait-fig { margin: 0; }
+.portrait-fig figcaption { margin-top: 1.9rem; font-family: var(--sans); font-size: .78rem; color: var(--ink-3); }
+.portrait-fig figcaption a { color: inherit; }
+.portrait-fig figcaption a:hover { color: var(--accent); }

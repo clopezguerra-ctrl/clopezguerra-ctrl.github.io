@@ -144,9 +144,12 @@ HOME = f"""<main id="main">
       Human Values (2015–16).</p>
       <p>My Ph.D. is from Columbia University in New York. You can find more details in my <a href="assets/docs/Lopez-Guerra_CV.pdf">CV</a>.</p>
     </div>
-    <div class="portrait has-credit">
-      <img src="assets/img/portrait.jpg" alt="Portrait of Claudio López-Guerra" width="900" height="900">
-    </div>
+    <figure class="portrait-fig">
+      <div class="portrait">
+        <img src="assets/img/portrait.jpg" alt="Portrait of Claudio López-Guerra" width="900" height="900">
+      </div>
+      <figcaption>Photo by Christian Hommel: <a href="https://www.christianhommel.com">www.christianhommel.com</a></figcaption>
+    </figure>
   </div>
 </section>
 
