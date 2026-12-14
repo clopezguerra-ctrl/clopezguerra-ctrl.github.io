@@ -2,12 +2,12 @@
    Plain CSS, no build step. Colours are taken from the Equal Subjection jacket. */
 
 :root {
-  --paper: #f7f5f0;
-  --paper-2: #efece4;
+  --paper: #ffffff;
+  --paper-2: #f3f3f3;
   --ink: #17191e;
   --ink-2: #4a4d55;
   --ink-3: #7a7d85;
-  --rule: #dcd8ce;
+  --rule: #e3e3e3;
   --accent: #1c3d63;        /* the navy of the Equal Subjection title */
   --accent-2: #2f6f8f;      /* the blue of the Democracy and Disenfranchisement subtitle */
   --serif: "Newsreader", "Iowan Old Style", Georgia, serif;
