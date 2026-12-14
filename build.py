@@ -439,9 +439,9 @@ TEACHING = band("photo-cactus.jpg", "Teaching", position="50% 30%") + """<main i
 WRITING = band("photo-bricks.jpg", "Public Writing", position="50% 40%") + """<main id="main">
 <section class="section">
   <div class="wrap"><div class="prose">
-    <p class="lede">I occasionally write op-eds and essays for newspapers and magazines. My work has appeared in
+    <p class="lede">I occasionally write op-eds and essays for newspapers and magazines. This work has appeared in
     venues such as <em>La Diaria</em>, <em>Nexos</em>, <em>Reforma</em>, <em>The Guardian</em>, and
-    <em>The Hill</em>. My work has also been mentioned in the
+    <em>The Hill</em>. My research has also been mentioned in the
     <a href="https://www.nytimes.com/2016/04/25/opinion/should-everybody-vote.html"><em>New York Times</em></a>
     and in the
     <a href="https://insurancenewsnet.com/oarticle/williams-democracy-is-under-assault-and-not-just-in-ukraine-we-need-to-stand-our-ground-here"><em>Richmond Times-Dispatch</em></a>.</p>
