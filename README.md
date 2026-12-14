@@ -18,6 +18,9 @@ images are in `assets/img/`.
 Repository **Settings → Pages → Build and deployment → Source: Deploy from a branch**,
 branch `main`, folder `/ (root)`.
 
+## Domain
+The site is served at https://claudiolopezguerra.com (DNS at Porkbun; four A records to GitHub Pages and a `www` CNAME). The `CNAME` file holds the domain; do not delete it.
+
 ## CV
 The CV is `assets/docs/Lopez-Guerra_CV.pdf`. To update it, replace that file (same name).
 
