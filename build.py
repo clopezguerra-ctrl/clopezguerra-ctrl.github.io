@@ -6,8 +6,11 @@ content lives in the PAGES table below. Run `python3 build.py` after any
 change and commit the regenerated .html files (GitHub Pages serves them as-is).
 """
 from pathlib import Path
+import hashlib
 
 ROOT = Path(__file__).parent
+# changes whenever the stylesheet changes, so browsers never keep an old copy
+CSS_VERSION = hashlib.md5((ROOT / "assets/css/style.css").read_bytes()).hexdigest()[:8]
 NAME = "Claudio López-Guerra"
 SITE_DESC = ("Claudio López-Guerra is a political philosopher at the University of Richmond "
              "working on democratic theory, political ethics, and institutional design.")
@@ -53,7 +56,7 @@ def head(title, desc=SITE_DESC):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/style.css?v={CSS_VERSION}">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
