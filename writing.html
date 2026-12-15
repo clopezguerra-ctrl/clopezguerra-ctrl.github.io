@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=7ce8a6d6">
+<link rel="stylesheet" href="assets/css/style.css?v=e2d8967e">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -34,7 +34,7 @@
   </div>
 </header>
 <div class="band">
-  <img src="assets/img/photo-bricks.jpg" alt="" style="object-position:50% 40%">
+  <img src="assets/img/band-bricks.jpg" alt="" style="object-position:center">
   <span class="credit">Photograph © Claudio López-Guerra</span>
   <div class="title"><h1>Public Writing</h1></div>
 </div>
@@ -51,10 +51,10 @@
 </section>
 </main>
 <div class="contact-sheet" aria-hidden="true">
-  <img src="assets/img/photo-fence.jpg" alt="" loading="lazy">
-  <img src="assets/img/photo-bricks.jpg" alt="" loading="lazy">
-  <img src="assets/img/photo-glass.jpg" alt="" loading="lazy">
-  <img src="assets/img/photo-cactus.jpg" alt="" loading="lazy">
+  <img src="assets/img/thumb-fence.jpg" alt="" loading="lazy">
+  <img src="assets/img/thumb-bricks.jpg" alt="" loading="lazy">
+  <img src="assets/img/thumb-glass.jpg" alt="" loading="lazy">
+  <img src="assets/img/thumb-cactus.jpg" alt="" loading="lazy">
 </div>
 <footer class="site-footer">
   <div class="inner">
@@ -67,6 +67,9 @@
   <img src="" alt="">
 </dialog>
 <script>
+  // photographs: no right-click or drag-to-save
+  document.addEventListener('contextmenu', e => { if (e.target.closest('.band, .contact-sheet, .shelf, .hero .bg, .feature .bg')) e.preventDefault(); });
+  document.addEventListener('dragstart', e => { if (e.target.closest('.band, .contact-sheet, .shelf')) e.preventDefault(); });
   // mobile menu
   const t = document.querySelector('.menu-toggle'), n = document.getElementById('nav');
   t.addEventListener('click', () => { const o = n.classList.toggle('open'); t.setAttribute('aria-expanded', o); });

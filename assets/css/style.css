@@ -311,3 +311,6 @@ main { flex: 1 0 auto; }
 /* Bookshelf strip */
 .shelf { margin: 1.6rem 0; }
 .shelf img { width: 100%; height: auto; }
+
+/* photographs: discourage saving */
+.band img, .contact-sheet img, .shelf img { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: none; }

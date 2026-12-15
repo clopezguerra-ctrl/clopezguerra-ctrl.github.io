@@ -92,10 +92,10 @@ def band(img, title, color=False, position="center"):
 
 
 FOOTER = f"""<div class="contact-sheet" aria-hidden="true">
-  <img src="assets/img/photo-fence.jpg" alt="" loading="lazy">
-  <img src="assets/img/photo-bricks.jpg" alt="" loading="lazy">
-  <img src="assets/img/photo-glass.jpg" alt="" loading="lazy">
-  <img src="assets/img/photo-cactus.jpg" alt="" loading="lazy">
+  <img src="assets/img/thumb-fence.jpg" alt="" loading="lazy">
+  <img src="assets/img/thumb-bricks.jpg" alt="" loading="lazy">
+  <img src="assets/img/thumb-glass.jpg" alt="" loading="lazy">
+  <img src="assets/img/thumb-cactus.jpg" alt="" loading="lazy">
 </div>
 <footer class="site-footer">
   <div class="inner">
@@ -108,6 +108,9 @@ FOOTER = f"""<div class="contact-sheet" aria-hidden="true">
   <img src="" alt="">
 </dialog>
 <script>
+  // photographs: no right-click or drag-to-save
+  document.addEventListener('contextmenu', e => {{ if (e.target.closest('.band, .contact-sheet, .shelf, .hero .bg, .feature .bg')) e.preventDefault(); }});
+  document.addEventListener('dragstart', e => {{ if (e.target.closest('.band, .contact-sheet, .shelf')) e.preventDefault(); }});
   // mobile menu
   const t = document.querySelector('.menu-toggle'), n = document.getElementById('nav');
   t.addEventListener('click', () => {{ const o = n.classList.toggle('open'); t.setAttribute('aria-expanded', o); }});
@@ -157,7 +160,7 @@ HOME = f"""<main id="main">
 </section>
 
 <section class="feature">
-  <div class="bg" style="background-image:url('assets/img/photo-glass.jpg')"></div>
+  <div class="bg" style="background-image:url('assets/img/feature-glass.jpg')"></div>
   <div class="wrap grid">
     <a href="equal-subjection.html" class="cover"><img src="assets/img/equal-subjection-front.jpg" alt="Cover of Equal Subjection: What Justice Demands of Political Leaders" width="900" height="1358"></a>
     <div>
@@ -335,7 +338,7 @@ gallery_html = "\n".join(
     f'    <figure><button type="button" data-full="assets/img/{f}"><img src="assets/img/{f}" alt="{a}" loading="lazy"></button><figcaption>{c}</figcaption></figure>'
     for f, a, c in GALLERY)
 
-EQUAL = band("photo-glass.jpg", "<em>Equal Subjection</em>", color=True, position="50% 45%") + f"""<main id="main">
+EQUAL = band("band-glass.jpg", "<em>Equal Subjection</em>", color=True) + f"""<main id="main">
 <section class="section">
   <div class="wrap es-intro">
     <div class="prose">
@@ -391,7 +394,7 @@ EQUAL = band("photo-glass.jpg", "<em>Equal Subjection</em>", color=True, positio
 </main>
 """
 
-TEACHING = band("photo-cactus.jpg", "Teaching", position="50% 30%") + """<main id="main">
+TEACHING = band("band-cactus.jpg", "Teaching") + """<main id="main">
 <section class="section">
   <div class="wrap"><div class="prose">
     <p class="lede">I teach undergraduate courses at the University of Richmond for the Political Science and PPEL
@@ -439,7 +442,7 @@ TEACHING = band("photo-cactus.jpg", "Teaching", position="50% 30%") + """<main i
 </main>
 """
 
-WRITING = band("photo-bricks.jpg", "Public Writing", position="50% 40%") + """<main id="main">
+WRITING = band("band-bricks.jpg", "Public Writing") + """<main id="main">
 <section class="section">
   <div class="wrap"><div class="prose">
     <p class="lede">I occasionally write op-eds and essays for newspapers and magazines. This work has appeared in
@@ -453,7 +456,7 @@ WRITING = band("photo-bricks.jpg", "Public Writing", position="50% 40%") + """<m
 </main>
 """
 
-CONTACT = band("photo-glass.jpg", "Contact", position="50% 70%") + f"""<main id="main">
+CONTACT = band("band-contact.jpg", "Contact") + f"""<main id="main">
 <section class="section">
   <div class="wrap contact-grid">
     <div>
