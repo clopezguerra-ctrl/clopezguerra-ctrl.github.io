@@ -368,6 +368,11 @@ EQUAL = band("photo-glass.jpg", "<em>Equal Subjection</em>", color=True, positio
   </div>
 </section>
 
+<figure class="shelf">
+  <img src="assets/img/bookshelf.jpg" alt="Equal Subjection on a shelf among other books in the Oxford Political Theory series" width="1600" height="534" loading="lazy">
+  <figcaption class="wrap small muted"><em>Equal Subjection</em> on the shelf with the Oxford Political Theory series. {CREDIT}.</figcaption>
+</figure>
+
 <section class="section" aria-labelledby="look">
   <div class="wrap">
     <p class="eyebrow" id="look">Look inside · click to enlarge</p>
