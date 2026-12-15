@@ -201,7 +201,7 @@ HOME = f"""<main id="main">
 </main>
 """
 
-RESEARCH = band("photo-fence.jpg", "Research", position="50% 55%") + f"""<main id="main">
+RESEARCH = band("bookshelf.jpg", "Research", color=True, position="50% 50%") + f"""<main id="main">
 <section class="section">
   <div class="wrap"><div class="prose">
     <p class="lede">I have focused on two fundamental questions in political philosophy. The first concerns
@@ -353,6 +353,9 @@ EQUAL = band("photo-glass.jpg", "<em>Equal Subjection</em>", color=True, positio
       the menu of solutions to current political problems, such as the crisis of democracy.</p>
       <p><em>Equal Subjection</em> is the most recent addition to the <a href="{OPT}">Oxford Political Theory</a>
       series, edited by Will Kymlicka and David Miller.</p>
+      <figure class="shelf">
+        <img src="assets/img/bookshelf.jpg" alt="Equal Subjection on a shelf among other books in the Oxford Political Theory series" width="1600" height="534" loading="lazy">
+      </figure>
       <p class="callout">A forthcoming episode of the podcast
       <a href="https://podcasts.apple.com/us/podcast/friction/id1872543472">Friction Philosophy</a>
       will be dedicated to <em>Equal Subjection</em>.</p>
@@ -367,11 +370,6 @@ EQUAL = band("photo-glass.jpg", "<em>Equal Subjection</em>", color=True, positio
     </div>
   </div>
 </section>
-
-<figure class="shelf wrap">
-  <img src="assets/img/bookshelf.jpg" alt="Equal Subjection on a shelf among other books in the Oxford Political Theory series" width="1600" height="534" loading="lazy">
-  <figcaption class="small muted"><em>Equal Subjection</em> on the shelf with the Oxford Political Theory series. {CREDIT}.</figcaption>
-</figure>
 
 <section class="section" aria-labelledby="look">
   <div class="wrap">
