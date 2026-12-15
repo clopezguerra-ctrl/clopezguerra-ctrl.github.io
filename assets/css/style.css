@@ -309,7 +309,7 @@ main { flex: 1 0 auto; }
 /* header with a second image on its right third (Equal Subjection page) */
 
 /* Bookshelf strip */
-.shelf { margin: 0; }
-.shelf img { width: 100%; height: auto; }
+.shelf { margin: 0 auto; }
+.shelf img { width: 100%; max-width: var(--measure); height: auto; }
 .shelf figcaption { padding-top: .7rem; padding-bottom: .2rem; }
 .shelf + .section { border-top: 0; }
